@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SQLGrid — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 0 20px;
+      line-height: 1.65;
+    }
+    a { color: #005cc5; text-decoration: none; }
+    @media (prefers-color-scheme: dark) { a { color: #58a6ff; } }
+    a:hover { text-decoration: underline; }
+    .meta { opacity: 0.7; }
+  </style>
+</head>
+<body>
+  <p><a href="./">&larr; SQLGrid Support</a> · <a href="./privacy-ko.html">한국어</a></p>
+  <h1>SQLGrid Privacy Policy</h1>
+  <p class="meta">Effective date: December 1, 2026</p>
+
+  <h2>Summary</h2>
+  <p>SQLGrid does not collect, track, or transmit your personal information, database connection details, SQL queries, or query results to any developer server or third party.</p>
+
+  <h2>On-Device Storage</h2>
+  <ul>
+    <li>Connection profiles, workspace tab state, query history, and favorites are stored locally in your iPad's app container.</li>
+    <li>Database passwords and SSH private keys are stored in your device-only Apple Keychain (<code>kSecAttrAccessibleWhenUnlockedThisDeviceOnly</code>).</li>
+  </ul>
+
+  <h2>Network Communication</h2>
+  <ul>
+    <li>SQLGrid connects only to the MySQL/MariaDB servers and SSH hosts you explicitly configure.</li>
+    <li>SQLGrid contains no analytics SDKs, advertising frameworks, or third-party crash telemetry.</li>
+  </ul>
+
+  <h2>Export and Sharing</h2>
+  <ul>
+    <li>Data is exported or shared only when you explicitly invoke result export (CSV, JSON, SQL INSERT), <code>.sql</code> script saving/sharing, or connection export (JSON / <code>mysql://</code> URI) to a destination you choose.</li>
+    <li>Connection exports never include database passwords, SSH private keys, SSH host keys, or pinned server certificates.</li>
+  </ul>
+
+  <h2>Data Deletion</h2>
+  <ul>
+    <li>You can delete any connection profile, SSH key, or query history entry inside SQLGrid at any time.</li>
+    <li>Uninstalling SQLGrid from your iPad removes all locally stored app data.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>For privacy or support inquiries, email <a href="mailto:gihyeon@gihyeon.com">gihyeon@gihyeon.com</a>.</p>
+</body>
+</html>
